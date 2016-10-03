@@ -138,26 +138,16 @@ return(scores.df)
 
 Score to each team’s tweet recorded
 ---------------------------------------------
-rays.scores <- score.sentiment(rays.text, pos.words,
-neg.words, .progress='text')
-orioles.scores <- score.sentiment(orioles.text, pos.words,
-neg.words, .progress='text')
-rockies.scores <- score.sentiment(rockies.text, pos.words,
-neg.words, .progress='text')
-nationals.scores <- score.sentiment(nationals.text, pos.words,
-neg.words, .progress='text')
-dodgers.scores <- score.sentiment(dodgers.text, pos.words,
-neg.words, .progress='text')
-mariners.scores <- score.sentiment(mariners.text, pos.words,
-neg.words, .progress='text')
-tigers.scores <- score.sentiment(tigers.text, pos.words,
-neg.words, .progress='text')
-cardinals.scores <- score.sentiment(cardinals.text, pos.words,
-neg.words, .progress='text')
-pirates.scores <- score.sentiment(pirates.text, pos.words,
-neg.words, .progress='text')
-angels.scores <- score.sentiment(angels.text, pos.words,
-neg.words, .progress='text')
+rays.scores <- score.sentiment(rays.text, pos.words, neg.words, .progress='text')
+orioles.scores <- score.sentiment(orioles.text, pos.words, neg.words, .progress='text')
+rockies.scores <- score.sentiment(rockies.text, pos.words, neg.words, .progress='text')
+nationals.scores <- score.sentiment(nationals.text, pos.words, neg.words, .progress='text')
+dodgers.scores <- score.sentiment(dodgers.text, pos.words, neg.words, .progress='text')
+mariners.scores <- score.sentiment(mariners.text, pos.words, neg.words, .progress='text')
+tigers.scores <- score.sentiment(tigers.text, pos.words, neg.words, .progress='text')
+cardinals.scores <- score.sentiment(cardinals.text, pos.words, neg.words, .progress='text')
+pirates.scores <- score.sentiment(pirates.text, pos.words, neg.words, .progress='text')
+angels.scores <- score.sentiment(angels.text, pos.words, neg.words, .progress='text')
 
 Give a name to each team
 --------------------------------
@@ -185,7 +175,6 @@ angels.scores$code = 'Angels'
 rbind
 ------
 t.scores = rbind(rays.scores, orioles.scores, rockies.scores, nationals.scores, dodgers.scores, mariners.scores, tigers.scores, cardinals.scores, pirates.scores, angels.scores)
-t.scores = rbind(rays.scores, orioles.scores, rockies.scores, nationals.scores, dodgers.scores)
 
 Sentiment Analysis Graph
 -------------------------------
